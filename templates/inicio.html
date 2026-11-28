@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% block title %}Inicio | Compostaje Escolar PAEC{% endblock %}
+
+{% block content %}
+<!-- Portada principal -->
+<section class="hero-composta text-center">
+    <div class="container py-5">
+        <span class="badge bg-warning text-dark px-3 py-2 mb-3 fs-6 rounded-pill">
+            <i class="bi bi-mortarboard-fill me-1"></i> Proyecto Aula, Escuela y Comunidad (PAEC)
+        </span>
+        <h1 class="display-4 fw-bold mb-3">Transforma tus Residuos Orgánicos en Vida</h1>
+        <p class="lead mb-4 mx-auto" style="max-width: 720px;">
+            Descubre cómo el compostaje escolar y doméstico reduce la contaminación, regenera nuestros suelos y fortalece el compromiso ambiental de nuestra comunidad educativa.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="{% url 'como_hacer' %}" class="btn btn-eco btn-lg px-4 shadow">
+                <i class="bi bi-journal-check me-2"></i>Aprende a hacer composta
+            </a>
+            <a href="{% url 'que_es' %}" class="btn btn-outline-light btn-lg px-4">
+                Explorar el tema
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Tarjetas de navegación rápida -->
+<section class="container my-5 py-3">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-bosque">Explora Nuestro Sitio Educativo</h2>
+        <p class="text-muted">Conoce cada etapa del compostaje y cómo aplicarlo en nuestra escuela</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 text-center">
+                <div class="icono-circulo bg-verde-suave text-bosque mx-auto mb-3">
+                    <i class="bi bi-question-circle-fill"></i>
+                </div>
+                <h5 class="fw-bold">¿Qué es una composta?</h5>
+                <p class="text-muted small">Comprende el proceso biológico mediante el cual la materia orgánica se convierte en abono fértil.</p>
+                <a href="{% url 'que_es' %}" class="btn btn-sm btn-outline-success mt-auto">Leer más</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 text-center">
+                <div class="icono-circulo bg-verde-suave text-bosque mx-auto mb-3">
+                    <i class="bi bi-flower1"></i>
+                </div>
+                <h5 class="fw-bold">¿Para qué sirve?</h5>
+                <p class="text-muted small">Conoce sus usos en huertos escolares, jardines y reducción de residuos sólidos.</p>
+                <a href="{% url 'para_que' %}" class="btn btn-sm btn-outline-success mt-auto">Leer más</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 text-center">
+                <div class="icono-circulo bg-verde-suave text-bosque mx-auto mb-3">
+                    <i class="bi bi-people-fill"></i>
+                </div>
+                <h5 class="fw-bold">Impacto PAEC</h5>
+                <p class="text-muted small">Descubre cómo estudiantes, docentes y familias trabajamos juntos por un plantel sustentable.</p>
+                <a href="{% url 'paec' %}" class="btn btn-sm btn-outline-success mt-auto">Ver proyecto</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
