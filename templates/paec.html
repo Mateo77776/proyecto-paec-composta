@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block title %}PAEC y Comunidad | Compostaje Escolar{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <span class="badge bg-success px-3 py-2 mb-2 rounded-pill">Programa Aula, Escuela y Comunidad</span>
+        <h1 class="display-5 fw-bold text-bosque">Nuestro Proyecto PAEC en Acción</h1>
+        <p class="lead text-muted">Uniendo el aprendizaje del aula con soluciones reales para nuestra escuela y entorno</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 border-top border-success border-4">
+                <h4 class="fw-bold text-bosque"><i class="bi bi-book-half me-2"></i>1. En el Aula</h4>
+                <p class="text-muted mb-0">Integramos conocimientos de biología, química, ecología y cultura digital para analizar la descomposición orgánica, medir temperaturas y difundir la ciencia del compostaje.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 border-top border-warning border-4">
+                <h4 class="fw-bold text-tierra"><i class="bi bi-building me-2"></i>2. En la Escuela</h4>
+                <p class="text-muted mb-0">Instalamos puntos de separación de residuos orgánicos en áreas de comida y mantenemos composteras escolares para nutrir los árboles y jardineras del plantel.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 border-top border-primary border-4">
+                <h4 class="fw-bold text-bosque"><i class="bi bi-people-fill me-2"></i>3. En la Comunidad</h4>
+                <p class="text-muted mb-0">Compartimos esta guía digital con madres, padres de familia y vecinos para replicar el compostaje en los hogares y reducir la basura de nuestra colonia.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm bg-verde-suave p-4 p-md-5 rounded-4 text-center">
+        <h3 class="fw-bold text-bosque mb-3">¿Cómo puedes participar hoy?</h3>
+        <p class="mx-auto mb-4" style="max-width: 680px;">
+            Separa tus cáscaras de fruta durante el receso, deposítalas en los contenedores verdes identificados del plantel y comparte este sitio web con tu familia.
+        </p>
+        <div>
+            <a href="{% url 'inicio' %}" class="btn btn-success btn-lg px-4">
+                <i class="bi bi-house-door-fill me-2"></i>Volver al Inicio
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

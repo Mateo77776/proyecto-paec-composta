@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block title %}Beneficios Ambientales | Compostaje PAEC{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-bosque">Beneficios Ambientales, Sociales y Económicos</h1>
+        <p class="lead text-muted">El impacto positivo de compostar nuestros residuos orgánicos</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 text-center">
+                <div class="icono-circulo bg-verde-suave text-bosque mx-auto mb-3">
+                    <i class="bi bi-cloud-haze2-fill"></i>
+                </div>
+                <h4 class="fw-bold text-bosque">Reduce Gases de Efecto Invernadero</h4>
+                <p class="text-muted">Al evitar que los desechos orgánicos se pudran sin oxígeno en basureros, se reduce la emisión de gas metano, uno de los principales causantes del calentamiento global.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 text-center">
+                <div class="icono-circulo bg-verde-suave text-bosque mx-auto mb-3">
+                    <i class="bi bi-droplet-fill"></i>
+                </div>
+                <h4 class="fw-bold text-bosque">Ahorro de Agua y Suelos Vivos</h4>
+                <p class="text-muted">La tierra abonada con composta retiene mejor la humedad de la lluvia y el riego, protegiendo las raíces contra sequías y evitando contaminar mantos freáticos con químicos.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 text-center">
+                <div class="icono-circulo bg-verde-suave text-bosque mx-auto mb-3">
+                    <i class="bi bi-piggy-bank-fill"></i>
+                </div>
+                <h4 class="fw-bold text-bosque">Ahorro Económico Escolar</h4>
+                <p class="text-muted">La escuela y las familias dejan de gastar dinero en fertilizantes comerciales y bolsas de tierra, produciendo su propio abono gratuito a partir de residuos cotidianos.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-5 p-4 p-md-5 bg-bosque text-white rounded-4 shadow">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h3 class="fw-bold mb-2">Economía Circular en Acción</h3>
+                <p class="mb-0 text-white-50">Lo que antes considerábamos "basura" en la cooperativa escolar o en la cocina de casa regresa a la tierra para producir nuevos alimentos y áreas verdes.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                <a href="{% url 'paec' %}" class="btn btn-eco btn-lg">Ver impacto en nuestra comunidad</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

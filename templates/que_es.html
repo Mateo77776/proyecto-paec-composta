@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% block title %}¿Qué es una composta? | Compostaje PAEC{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-bosque">¿Qué es una composta?</h1>
+        <p class="lead text-muted">El reciclaje natural que convierte los desechos orgánicos en nutrientes para la tierra</p>
+    </div>
+
+    <div class="row align-items-center g-5 mb-5">
+        <div class="col-lg-6">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80" 
+                 alt="Tierra fértil y plantas" class="img-fluid rounded-4 shadow">
+        </div>
+        <div class="col-lg-6">
+            <h3 class="fw-bold text-tierra mb-3">Definición y Origen Natural</h3>
+            <p>
+                La <strong>composta</strong> (o compost) es un abono orgánico de alta calidad obtenido a partir de la descomposición controlada de residuos vegetales y animales mediante la acción de millones de microorganismos benéficos (bacterias, hongos y lombrices).
+            </p>
+            <p>
+                En la naturaleza, las hojas que caen de los árboles y los restos de plantas se descomponen formando el <em>humus</em> del bosque. El compostaje imita este ciclo ecológico de manera ordenada, limpia y sin malos olores.
+            </p>
+            <div class="p-3 bg-verde-suave rounded-3 border-start border-success border-4">
+                <strong class="text-bosque"><i class="bi bi-info-circle-fill me-2"></i>Dato clave:</strong>
+                El resultado final es una tierra oscura, esponjosa y con agradable aroma a bosque húmedo.
+            </div>
+        </div>
+    </div>
+
+    <!-- Fases del proceso biológico -->
+    <h3 class="text-center fw-bold text-bosque mb-4">¿Cómo ocurre la transformación biológica?</h3>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 border-top border-success border-4">
+                <h5 class="fw-bold text-bosque">1. Descomposición Inicial</h5>
+                <p class="text-muted mb-0">Las bacterias comienzan a degradar los azúcares y componentes blandos de frutas y verduras, liberando calor natural.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 border-top border-warning border-4">
+                <h5 class="fw-bold text-tierra">2. Fase Termófila (Calor)</h5>
+                <p class="text-muted mb-0">La temperatura sube entre 50 °C y 65 °C, lo que ayuda a reducir semillas de maleza y bacterias dañinas de manera natural.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-eco shadow-sm h-100 p-4 border-top border-primary border-4">
+                <h5 class="fw-bold text-bosque">3. Maduración y Humus</h5>
+                <p class="text-muted mb-0">La mezcla se enfría y estabiliza, transformándose en abono maduro rico en nutrientes listos para las raíces.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

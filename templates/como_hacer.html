@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% block title %}¿Cómo hacer una composta? | Compostaje PAEC{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-bosque">¿Cómo hacer una composta paso a paso?</h1>
+        <p class="lead text-muted">Guía práctica para elaborar abono orgánico en la escuela o en casa sin malos olores</p>
+    </div>
+
+    <!-- Materiales permitidos y prohibidos -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="card card-eco shadow-sm h-100 border-top border-success border-4 p-4">
+                <h4 class="fw-bold text-bosque mb-3"><i class="bi bi-check-circle-fill text-success me-2"></i>¿Qué SÍ agregar?</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>Materiales verdes (Nitrógeno):</strong> Cáscaras de frutas y verduras, restos de café, bolsas de té, pasto recién cortado.</li>
+                    <li class="list-group-item"><strong>Materiales cafés (Carbono):</strong> Hojas secas, ramas pequeñas trituradas, cartón sin tinta, aserrín natural, cascarón de huevo triturado.</li>
+                    <li class="list-group-item"><strong>Base y humedad:</strong> Tierra negra de jardín y agua limpia (solo para humedecer, sin encharcar).</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card card-eco shadow-sm h-100 border-top border-danger border-4 p-4">
+                <h4 class="fw-bold text-danger mb-3"><i class="bi bi-x-circle-fill me-2"></i>¿Qué NO agregar?</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Carnes, pescados, huesos o lácteos (generan malos olores y atraen fauna nociva).</li>
+                    <li class="list-group-item">Comida cocinada con aceites, grasas o salsas.</li>
+                    <li class="list-group-item">Heces de perros o gatos.</li>
+                    <li class="list-group-item">Plásticos, metales, vidrios o papel con tintas brillantes.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pasos numerados -->
+    <h3 class="fw-bold text-center text-bosque mb-4">Procedimiento en 5 Pasos</h3>
+    <div class="row g-3">
+        <div class="col-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm border-start border-success border-5">
+                <h5 class="fw-bold text-bosque">Paso 1: Prepara el contenedor o espacio</h5>
+                <p class="mb-0 text-muted">Elige un huacal de madera, bote perforado o espacio directo en tierra con sombra parcial y buen drenaje en el fondo.</p>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm border-start border-success border-5">
+                <h5 class="fw-bold text-bosque">Paso 2: Coloca la cama base seca</h5>
+                <p class="mb-0 text-muted">Agrega una capa de 10 cm de ramas delgadas y hojas secas en el fondo para permitir que circule el aire.</p>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm border-start border-success border-5">
+                <h5 class="fw-bold text-bosque">Paso 3: Alterna capas verdes y cafés</h5>
+                <p class="mb-0 text-muted">Coloca una capa de restos de frutas/verduras picados (verdes) y cúbrela con el doble de hojas secas o tierra (cafés) para evitar moscas.</p>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm border-start border-success border-5">
+                <h5 class="fw-bold text-bosque">Paso 4: Mantén la humedad y aireación</h5>
+                <p class="mb-0 text-muted">Rocía un poco de agua para que esté húmeda como una esponja exprimida y revuelve la mezcla una vez por semana para oxigenarla.</p>
+            </div>
+        </div>
+        <div class="col-12">
+            <div class="p-4 bg-white rounded-4 shadow-sm border-start border-success border-5">
+                <h5 class="fw-bold text-bosque">Paso 5: Cosecha tu composta (8 a 12 semanas)</h5>
+                <p class="mb-0 text-muted">Cuando el material tenga color café oscuro, textura suelta y olor a tierra húmeda, pásalo por una malla y úsalo en tus plantas.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
